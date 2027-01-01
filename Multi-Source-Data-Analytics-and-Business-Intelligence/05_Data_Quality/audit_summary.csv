@@ -1,0 +1,14 @@
+Rule,Issue_Count
+Missing Values - Transaction,0
+Missing Values - Customer,2
+Missing Values - Product,0
+Duplicate Transaction Records,0
+Duplicate Customer Records,0
+Duplicate Product Records,0
+Duplicate Transaction Keys,0
+Duplicate Customer Keys,0
+Duplicate Product Keys,0
+Invalid Customer Age,0
+Negative Transaction Amount,0
+Missing Product References,0
+Missing Customer References,0

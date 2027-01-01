@@ -1,0 +1,3 @@
+Source_Table,Record_Key,Rule,Issue_Value,Severity
+customer,csv_628,Missing Values,One or more fields are missing,High
+customer,csv_831,Missing Values,One or more fields are missing,High
