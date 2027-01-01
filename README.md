@@ -1,7 +1,6 @@
-# Multi-Source-Data-Analytics
+# Multi-Source-Data-Analytics and Business Intelligence
 Data analytics and visualization using Python, Pandas, Excel and Power BI
 
-# Multi-Source Data Analytics and Business Intelligence
 
 ## Project Overview
 
